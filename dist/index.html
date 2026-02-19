@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HydroBoost – Hidratación Inteligente</title>
+  <meta name="description" content="HydroBoost: bebidas hidratantes premium con electrolitos y vitaminas naturales. Energía, salud y sabor.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    :root {
+      --primary: #00a8ff;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --gradient: linear-gradient(135deg,#00a8ff,#192a56);
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Segoe UI',sans-serif;background:var(--light);color:var(--dark);line-height:1.6}
+    header{position:fixed;top:0;width:100%;background:#fffdfdeb;backdrop-filter:blur(10px);box-shadow:0 2px 6px rgba(0,0,0,.1);z-index:10}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 5%;}
+    nav h1{font-size:1.8rem;color:var(--dark)}nav span{color:var(--primary)}
+    nav ul{list-style:none;display:flex;gap:1.5rem}
+    nav a{text-decoration:none;color:var(--dark);font-weight:500;transition:.3s}
+    nav a:hover{color:var(--primary)}
+    main{margin-top:80px}
+    .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding:4rem 5%;gap:2rem;max-width:1200px;margin:auto}
+    .hero img{width:400px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+    .hero-content{max-width:500px}
+    .hero-content h2{font-size:2.8rem;color:var(--dark);margin-bottom:1rem}
+    .hero-content p{margin-bottom:2rem}
+    .btn{background:var(--gradient);color:white;padding:1rem 2rem;border:none;border-radius:40px;cursor:pointer;font-weight:600;text-decoration:none;transition:.3s}
+    .btn:hover{opacity:.9;transform:translateY(-3px)}
+    section{padding:4rem 5%;max-width:1200px;margin:auto}
+    h3.section-title{text-align:center;font-size:2rem;margin-bottom:2rem;position:relative}
+    h3.section-title::after{content:'';position:absolute;width:60px;height:3px;background:var(--primary);bottom:-10px;left:50%;transform:translateX(-50%)}
+    .grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+    .card{background:white;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,.05);padding:2rem;text-align:center;transition:.3s}
+    .card:hover{transform:translateY(-8px);box-shadow:0 12px 30px rgba(0,0,0,.1)}
+    .card i{font-size:2.5rem;color:var(--primary);margin-bottom:1rem}
+    .productos img{width:100%;border-radius:10px;object-fit:cover;height:200px}
+    footer{background:var(--dark);color:white;padding:2rem 5%;text-align:center}
+    .socials a{color:white;margin:0 .5rem;font-size:1.4rem;transition:.3s}
+    .socials a:hover{color:var(--primary)}
+    .whatsapp{position:fixed;bottom:25px;right:25px;background:#25D366;color:white;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 5px 15px rgba(0,0,0,.2);z-index:100;transition:.3s}
+    .whatsapp:hover{transform:scale(1.1)}
+    @media(max-width:768px){.hero{flex-direction:column;text-align:center}.hero img{width:100%;max-width:300px}.hero-content h2{font-size:2rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Hydro<span>Boost</span></h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Hidratación Inteligente para un Rendimiento Superior</h2>
+        <p>Bebidas con electrolitos, vitaminas naturales y energía limpia. Perfectas para atletas, profesionales y quienes buscan bienestar.</p>
+        <a href="#productos" class="btn">Ver Productos</a>
+      </div>
+      <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bebidas HydroBoost">
+    </section>
+
+    <section id="beneficios">
+      <h3 class="section-title">Beneficios Clave</h3>
+      <div class="grid">
+        <div class="card"><i class="fas fa-bolt"></i><h4>Energía Instantánea</h4><p>Fórmula avanzada que recarga tu cuerpo y mente en minutos.</p></div>
+        <div class="card"><i class="fas fa-tint"></i><h4>Hidratación Celular</h4><p>Balance óptimo de electrolitos para mantener tu rendimiento.</p></div>
+        <div class="card"><i class="fas fa-leaf"></i><h4>Natural y Saludable</h4><p>Sin azúcares añadidos ni conservantes artificiales.</p></div>
+      </div>
+    </section>
+
+    <section id="productos" class="productos">
+      <h3 class="section-title">Nuestros Productos</h3>
+      <div class="grid">
+        <div class="card"><img src="https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Citrus"><h4>HydroBoost Citrus</h4><p>Refrescante sabor cítrico con vitamina C.</p><a href="https://wa.me/593939131306?text=Hola!%20Quiero%20saber%20más%20sobre%20HydroBoost%20Citrus." class="btn">Comprar</a></div>
+        <div class="card"><img src="https://images.pexels.com/photos/4109730/pexels-photo-4109730.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tropical"><h4>HydroBoost Tropical</h4><p>Sabor mango-maracuyá, con vitaminas del complejo B.</p><a href="https://wa.me/593939131306?text=Estoy%20interesado%20en%20HydroBoost%20Tropical." class="btn">Comprar</a></div>
+        <div class="card"><img src="https://images.pexels.com/photos/4113921/pexels-photo-4113921.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Berry"><h4>HydroBoost Berry</h4><p>Antioxidantes naturales y sabor intenso a frutos rojos.</p><a href="https://wa.me/593939131306?text=Hola!%20Quiero%20comprar%20HydroBoost%20Berry." class="btn">Comprar</a></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h3 class="section-title">Contáctanos</h3>
+      <div style="text-align:center;max-width:700px;margin:auto">
+        <p>¿Tienes preguntas o deseas distribuir HydroBoost? Escríbenos y te responderemos enseguida.</p><br>
+        <p><i class="fas fa-envelope"></i> info@hydroboost.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Guayaquil, Ecuador</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HydroBoost. Todos los derechos reservados.</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/593939131306" class="whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</body>
+</html>
